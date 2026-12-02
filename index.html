@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5ead5">
+  <title>Hello Cutie!</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: clamp(8px, 2vw, 24px);
+      background: #f3eee9;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .scene {
+      position: relative;
+      width: min(100%, 1100px);
+      line-height: 0;
+      overflow: hidden;
+      box-shadow: 0 8px 28px rgba(75, 34, 26, .12);
+    }
+    .scene img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .open-link {
+      position: absolute;
+      left: 36.4%;
+      top: 81.3%;
+      width: 26.4%;
+      height: 9.0%;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      color: transparent;
+      text-decoration: none;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      outline-offset: 4px;
+    }
+    .open-link:focus-visible {
+      outline: 3px solid #8c171b;
+    }
+    .open-link:hover { background: rgba(255,255,255,.08); }
+    @media (max-width: 520px) {
+      body { padding: 5px; }
+      .scene { width: 100%; }
+      .open-link { min-height: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="scene" aria-label="Hello Cutie welcome page">
+    <img src="assets/page1-reference.jpg" alt="Hello Cutie gift page with two cute cats">
+    <a class="open-link" href="page2.html" aria-label="Click to open the surprise">Click To Open</a>
+  </main>
+</body>
+</html>
